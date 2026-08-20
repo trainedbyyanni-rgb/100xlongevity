@@ -842,3 +842,43 @@ sup.citation-marker a {
     color: #999;
   }
 }
+
+/* ── STICKY BOOK A CALL (shared: index.html, coaching.html) ── */
+.sticky-book-call {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 500;
+  background: #111;
+  color: #fff;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.14em;
+  padding: 14px 28px;
+  text-decoration: none;
+  border: 1px solid #111;
+  transition: opacity 0.15s;
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+}
+
+.sticky-book-call.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.sticky-book-call:hover { opacity: 0.85; }
+
+@media (max-width: 640px) {
+  .sticky-book-call {
+    bottom: 16px;
+    right: 16px;
+    left: 16px;
+    text-align: center;
+    font-size: 0.85rem;
+    padding: 13px 20px;
+  }
+}

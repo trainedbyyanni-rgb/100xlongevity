@@ -215,6 +215,11 @@
     <div class="hero-float">
       <h1>The Research Broken Down For You</h1>
     </div>
+    <p class="hero-sub">Training, cognition, and pharmacology, coached as one integrated system. If you want that built around your own physiology, start with a call.</p>
+    <div class="hero-btns">
+      <a href="https://calendly.com/trainedbyyanni/30min" target="_blank" class="btn-p">Book a Call</a>
+      <a href="cognitive/index.html" class="btn-g">Explore The Research</a>
+    </div>
   </section>
 
   <!-- PHILOSOPHY STRIP -->
@@ -401,6 +406,9 @@
 
 </div>
 
+<!-- STICKY BOOK A CALL -->
+<a href="https://calendly.com/trainedbyyanni/30min" target="_blank" class="sticky-book-call" id="sticky-book-call">Book a Call</a>
+
 <script>
   let _buf = '';
   document.addEventListener('keydown', function(e) {
@@ -448,6 +456,19 @@
     document.addEventListener('click', function (e) {
       if (!e.target.closest('.has-dropdown')) {
         document.querySelectorAll('.has-dropdown').forEach(function (li) { li.classList.remove('is-open'); });
+      }
+    });
+  })();
+</script>
+<script>
+  (function () {
+    const btn = document.getElementById('sticky-book-call');
+    if (!btn) return;
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 500) {
+        btn.classList.add('is-visible');
+      } else {
+        btn.classList.remove('is-visible');
       }
     });
   })();
