@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://100xlongevity.net/sitemap.xml
