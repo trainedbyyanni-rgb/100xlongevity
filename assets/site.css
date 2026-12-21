@@ -130,3 +130,6 @@ form textarea,form .f2 input{width:100%;font:400 17px/1.5 "DM Sans",sans-serif;c
 .me{margin:34px 0 0;max-width:300px}.me img{width:100%;height:auto;display:block}.me figcaption{margin-top:10px}.s1{top:96px}
 @media(max-width:1020px){.wall{columns:2}}@media(max-width:560px){.wall{columns:1}}
 .me{max-width:none}.me>div{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.me .ph img{height:100%}
+.sys{color:var(--dim);font-size:16px}.sys strong{color:var(--ink);font-weight:600}
+.msgs{display:grid;gap:12px;margin-top:22px;max-width:440px}.msgs img{width:100%;height:auto;display:block;border-radius:16px}
+.cq{display:block;margin-top:8px;color:var(--ink)}
